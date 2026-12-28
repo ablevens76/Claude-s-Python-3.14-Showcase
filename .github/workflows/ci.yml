@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: ["main", "master"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Python ${{ matrix.python-version }}
+    # Pinned: setup-python has no 3.9 build for Ubuntu 26.04 (ubuntu-latest)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.12", "3.13"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Show interpreter details
+        run: python -c "import sys, platform; print(sys.version); print(platform.platform())"
+
+      - name: Syntax check (py_compile)
+        run: python -m py_compile py314_showcase/__init__.py py314_showcase/probe.py py314_showcase/tstrings.py py314_showcase/benchmarks.py py314_showcase/report.py py314_showcase/__main__.py tests/test_showcase.py
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run capability probe
+        run: python -m py314_showcase probe
+
+      - name: Run quick benchmark suite & emit artifacts
+        run: |
+          python -m py314_showcase run --quick \
+            --json "${RUNNER_TEMP}/report.json" \
+            --md "${RUNNER_TEMP}/report.md" \
+            --html "${RUNNER_TEMP}/report.html"
+          test -s "${RUNNER_TEMP}/report.json"
+          test -s "${RUNNER_TEMP}/report.md"
+          test -s "${RUNNER_TEMP}/report.html"

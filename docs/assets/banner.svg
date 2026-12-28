@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Claude's Python 3.14 Showcase — Version-Aware Modern Python &amp; 3.14 Readiness">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="52%" stop-color="#0c172a"/>
+      <stop offset="100%" stop-color="#091d2b"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="15%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="88%" cy="72%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowL)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowR)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="17.25" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="52" y="0" width="380" height="3.5" rx="2" fill="url(#accentLine)"/>
+
+  <!-- Left Title Block -->
+  <text x="58" y="64" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2">ABLEVENS76  //  PURE STDLIB  //  PYTHON 3.9 - 3.14+</text>
+  <text x="58" y="122" fill="#f1f5f9" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">Python 3.14 Showcase</text>
+  <text x="58" y="160" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="400">Version-aware runtime capability probe, security-hardened PEP 750</text>
+  <text x="58" y="186" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="19" font-weight="400">templates, and zero-dependency honest benchmarks.</text>
+
+  <!-- Honesty Badges -->
+  <g transform="translate(58, 224)">
+    <rect width="116" height="32" rx="16" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.55"/>
+    <circle cx="19" cy="16" r="4" fill="#34d399"/>
+    <text x="31" y="21" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">[NATIVE]</text>
+
+    <rect x="130" width="188" height="32" rx="16" fill="#f59e0b" fill-opacity="0.15" stroke="#fbbf24" stroke-opacity="0.55"/>
+    <circle cx="149" cy="16" r="4" fill="#fbbf24"/>
+    <text x="161" y="21" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">[COMPAT BACKPORT]</text>
+
+    <rect x="332" width="152" height="32" rx="16" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <text x="408" y="21" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5" font-weight="700">ZERO DEPS</text>
+  </g>
+
+  <!-- Right Diagnostic Card Motif -->
+  <g transform="translate(778, 42)">
+    <rect width="366" height="236" rx="14" fill="#0b1220" fill-opacity="0.92" stroke="#243247" stroke-width="1.2"/>
+    <circle cx="24" cy="24" r="5" fill="#f43f5e" opacity="0.8"/>
+    <circle cx="42" cy="24" r="5" fill="#fbbf24" opacity="0.8"/>
+    <circle cx="60" cy="24" r="5" fill="#34d399" opacity="0.8"/>
+    <text x="344" y="28" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">py314.showcase/v1</text>
+    <line x1="16" y1="42" x2="350" y2="42" stroke="#1e293b"/>
+
+    <!-- Feature Track Rows -->
+    <text x="22" y="72" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5">PEP 703  No-GIL Probe</text>
+    <rect x="260" y="59" width="84" height="18" rx="4" fill="#fbbf24" fill-opacity="0.18"/>
+    <text x="302" y="72" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700">PROBED</text>
+
+    <text x="22" y="106" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5">PEP 750  HTML / SQL t-str</text>
+    <rect x="260" y="93" width="84" height="18" rx="4" fill="#34d399" fill-opacity="0.18"/>
+    <text x="302" y="106" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700">ESCAPED</text>
+
+    <text x="22" y="140" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5">PEP 649  annotationlib</text>
+    <rect x="260" y="127" width="84" height="18" rx="4" fill="#38bdf8" fill-opacity="0.18"/>
+    <text x="302" y="140" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700">AUTO</text>
+
+    <text x="22" y="174" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12.5">PEP 784  zstd / zlib / xz</text>
+    <rect x="260" y="161" width="84" height="18" rx="4" fill="#34d399" fill-opacity="0.18"/>
+    <text x="302" y="174" text-anchor="middle" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="700">SHA-256</text>
+
+    <!-- Version Timeline Rail -->
+    <line x1="28" y1="208" x2="338" y2="208" stroke="#334155" stroke-width="2"/>
+    <line x1="28" y1="208" x2="274" y2="208" stroke="url(#accentLine)" stroke-width="2.5"/>
+    <circle cx="28" cy="208" r="5" fill="#38bdf8"/>
+    <circle cx="110" cy="208" r="4" fill="#38bdf8"/>
+    <circle cx="192" cy="208" r="4" fill="#34d399"/>
+    <circle cx="274" cy="208" r="4" fill="#34d399"/>
+    <circle cx="338" cy="208" r="5.5" fill="#fbbf24"/>
+    <text x="28" y="226" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">3.9</text>
+    <text x="110" y="226" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">3.10</text>
+    <text x="192" y="226" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">3.12</text>
+    <text x="274" y="226" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10">3.13</text>
+    <text x="338" y="226" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700">3.14+</text>
+  </g>
+</svg>
