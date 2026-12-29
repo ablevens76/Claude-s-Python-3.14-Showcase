@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py314-showcase"
+version = "1.0.0"
+description = "Version-aware modern Python & 3.14-readiness benchmark and safe template string showcase (pure stdlib, 3.9+)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Aaron Blevens (ablevens76)" }
+]
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: System :: Benchmark",
+    "Topic :: Security",
+]
+
+[project.scripts]
+py314-showcase = "py314_showcase.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["py314_showcase*"]
